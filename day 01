@@ -1,0 +1,11 @@
+Day 1: SAP S/4HANA Fundamentals & The Evolution of ERP
+
+Topic: Understanding the core difference between traditiona ERP and SAP S/4HANA.
+
+Key Learnings:
+
+In-Memory Computing: Unlike traditional ERP systems that run on a standard database (like Oracle or SQL Server), S/4HANA runs on SAP HANA. This means data is stored in the RAM , allowing for real-time processing of massive datasets—critical for logistics and waste management tracking.
+
+Simplified Data Model: S/4HANA removes "aggregate tables." In older systems, the computer had to pre-calculate totals. Now, the system calculates totals on-the-fly from line items, reducing data footprint and increasing speed.
+
+The Fiori Interface: Moved away from the complex "SAP GUI" (the old grey windows) to SAP Fiori, which is a web-based, tile-driven interface. This makes enterprise software as intuitive as a consumer app.
