@@ -1,0 +1,18 @@
+Day 2:
+Topic: Navigating the backend data structures of an ERP.
+
+Key Tools
+SE11 (Data Dictionary): The "Blueprint" tool. I use this to see the structure of a table—what the columns are called, their data types (e.g., CHAR, NUMC), and how they link to other tables (Foreign Keys).
+
+SE16N (General Table Display): The analyst's "SQL Query" interface. While developers write ABAP, analysts use SE16N to filter, sort, and extract raw data from the system without needing a frontend report.
+
+Common SAP Tables for Analysiss
+To understand how business data is stored, I looked into these "Master Data" tables:
+
+MARA: General Material Data (The "what",types of waste containers).
+
+KNA1: Customer Master (The "who", the commercial clients being serviced).
+
+VBAK: Sales Document Header Data (The "transaction",  the specific service order).
+  
+  SE16N performs Data Profiling, if theres any error in invoices reported by customers, I query the correct tables to see if the raw data fields were entered correctly at source. 
