@@ -1,0 +1,13 @@
+Day 3: System Monitoring & Troubleshooting (SM37 / ST22)
+  SM37 (Background Job Overview): In large enterprises, many tasks (like payroll, mass invoicing, or data synchronization) run automatically in the "background." I use SM37 to monitor these jobs.
+
+Status Checks: I look for "Cancelled" jobs, which indicate a failure in an automated business process.
+
+Logs: Analyzing the job log allows me to see exactly at what step the process stopped.
+  ST22 (ABAP Runtime Errors / Dumps): When a transaction crashes for a user, the system generates an "ABAP Dump." ST22 is where I find the technical post-mortem.
+
+Error Analysis: It provides the specific "Exception" (e.g., DATA_ILL_FORMAT_SIGN or COMPUTE_INT_ZERODIVIDE) and points to the exact line of code that failed.
+  Example:
+if a customer reports that a scheduled data export failed, my first step would be SM37 to check the job status. If it cancelled, I would then cross-reference the time with ST22 to find the corresponding dump.
+
+This workflow allows me to move from a vague "it's not working" report to a specific technical finding (e.g., "The job failed because of a null value in the customer's address field in table KNA1").
